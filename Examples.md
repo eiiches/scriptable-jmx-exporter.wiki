@@ -23,3 +23,12 @@ Examples
   - pattern: 'org\\.apache\\.flume\\.sink:type=foo-sink.*'
     skip: true
 ```
+
+### [eiiches/java-procfs-mbeans-agent](https://github.com/eiiches/java-procfs-mbeans-agent)
+
+[Base Configuration](#base-configuration) is probably enough. If you want metric names to contain the path to the metric file in /proc filesystem (which is a `path` key property of the MBeans), you can do so using the following rule.
+
+```
+  - pattern: 'procfs'
+    transform: default_transform_v1(["path"]; false)
+```
