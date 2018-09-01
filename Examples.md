@@ -8,7 +8,7 @@ rules:
       - 'com\\.sun\\.management:type=HotSpotDiagnostic:DiagnosticOptions'
       - 'java\\.lang:type=Threading:AllThreadIds'
     skip: true
-  - pattern: 'java.lang'
+  - pattern: 'java.lang|java.nio'
     transform: default_transform_v1(["type"]; false)
 ```
 
